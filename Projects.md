@@ -1,5 +1,3 @@
-# Projects
-
 ACM works on lots of different projects. This page covers ones that have been completed.
 
 
