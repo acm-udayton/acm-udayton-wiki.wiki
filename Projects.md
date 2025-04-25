@@ -5,6 +5,8 @@ ACM works on lots of different projects. This page covers ones that have been co
 
 Rackmounted server hosted in UD's Cyber Range that ACM members can access via SSH.
 
+Security is handled by WireGuard; officers can access the WireGuard portal by logging in [here](http://172.16.249.21:52821/). Each club member must be granted a separate WireGuard auth that gives them SSH permission.
+
 
 ## Minecraft server
 
