@@ -3,14 +3,17 @@ ACM works on lots of different projects. This page covers ones that have been co
 
 ## ACM Server
 
-Rackmounted server hosted in UD's Cyber Range that ACM members can access via SSH.
+Rackmounted server hosted in UD's Cyber Range that ACM members can access via SSH. Each user account must be set up beforehand.
 
 Security is handled by WireGuard; officers can access the WireGuard portal by logging in [here](http://172.16.249.21:52821/). Each club member must be granted a separate WireGuard auth that gives them SSH permission.
+
 
 
 ## Minecraft server
 
 Runs on the ACM server.
+
+Does not use Portainer even though we have Portainer set up because we didn't end up needing it. [https://172.16.249.67:9443/#!/home](https://172.16.249.67:9443/#!/home)
 
 
 ## pongpong
